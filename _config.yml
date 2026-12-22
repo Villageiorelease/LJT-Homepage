@@ -5,8 +5,8 @@ title                    : "Junteng Liu"
 title_separator          : "-"
 name                     : &name "Junteng Liu"
 description              : &description "First-year PhD candidate at HKUST NLP Group"
-url                      : https://Villageiorelease.github.io/LJT-Homepage
-baseurl                  : ""
+url                      : "https://Villageiorelease.github.io"
+baseurl                  : "/LJT-Homepage"
 repository               : "Villageiorelease/LJT-Homepage"
 
 # Site Author
